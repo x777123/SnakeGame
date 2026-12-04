@@ -6,6 +6,43 @@ Java Swing을 기반으로 개발한 클래식 스네이크 게임으로, Java �
 
 이 프로젝트는 시작 메뉴, 점수 시스템, 최고 점수 로컬 저장, 사운드 효과, 속도 증가 등의 기능을 포함한 비교적 완성도 높은 스네이크 게임을 구현하였습니다. 객체지향 설계를 적용하여 코드 구조가 명확합니다.
 
+
+## 🎬 게임 시연 영상 (Demo Video)
+
+아래 이미지를 클릭하면 SnakeGame의 실제 실행 영상을 확인할 수 있습니다.
+
+[![SnakeGame Demo](https://img.youtube.com/vi/S_fiJ8SddIc/0.jpg)](https://youtu.be/S_fiJ8SddIc)
+
+[YouTube 시연 영상 보기](https://youtu.be/S_fiJ8SddIc)
+
+## 📸 게임 실행 결과 (Screenshots)
+
+### 1. 게임 시작 화면
+
+스페이스바를 누르면 게임이 시작되며, 저장된 최고 점수를 확인할 수 있습니다.
+
+<img src="screenshots/start.png" width="400">
+
+### 2. 게임 진행 화면
+
+방향키를 사용하여 뱀을 움직이고 먹이를 획득합니다.
+
+<img src="screenshots/playing.png" width="400">
+
+### 3. 점수 증가 화면
+
+먹이를 먹으면 뱀의 길이가 늘어나고 점수가 증가합니다.
+
+<img src="screenshots/score.png" width="400">
+
+### 4. 게임 종료 화면
+
+벽이나 자신의 몸에 부딪히면 게임이 종료됩니다. 스페이스바를 누르면 다시 시작할 수 있습니다.
+
+<img src="screenshots/gameover.png" width="400">
+
+
+
 ## 주요 기능
 
 - 시작 메뉴 화면
